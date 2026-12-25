@@ -1,23 +1,33 @@
 # Muhammad Usman Jamil
 
-**WordPress Developer & QA Engineer**
+**WordPress Developer & QA Engineer** | Lahore, Pakistan (UTC+5) | Working remotely worldwide
 
-I build, test and maintain multilingual WordPress websites, with 4+ years of experience and 20+ websites delivered.
+I build, test and maintain WordPress websites for businesses. My recent work is on multilingual marketplaces in English, Arabic and Urdu. I have 4+ years of experience and 20+ delivered websites.
+
+## What I can help with
+
+- **New websites:** business sites, WooCommerce stores and marketplaces
+- **Figma to WordPress:** responsive pages that match the design
+- **Fixes and care:** bugs, migrations, updates and page speed
+- **Website QA:** functional and responsive testing with clear bug reports
 
 ## Current projects
 
-- **[Tajer](https://thetajer.com)**: fashion and textile platform in English and Urdu. Lead developer.
-- **[Serve The Galaxy](https://servethegalaxy.com)**: services marketplace in English and Arabic. Built and managed by me.
+| Project | About | My role |
+|---|---|---|
+| [Serve The Galaxy](https://servethegalaxy.com) | Saudi services marketplace in English and Arabic, with project requests, proposals and paid plans | Built and managed by me |
+| [Tajer](https://thetajer.com) | Fashion and textile platform in English and Urdu, with product listings, a tailor directory and jobs | Lead developer |
 
-Most of the code for these projects is in private repositories.
+Client and product code is kept in private repositories. You can see the live websites above.
 
-## Skills
+## Tools
 
 - **WordPress:** Elementor, WooCommerce, ACF, child themes, custom post types
-- **Frontend:** HTML, CSS, Bootstrap, Figma to WordPress
-- **QA:** functional and responsive testing, bug reports, page speed
-- **Workflow:** AI-assisted development with Claude Code
+- **Frontend:** HTML, CSS, Bootstrap, jQuery, Figma
+- **Backend:** PHP customization, template overrides
+- **QA and hosting:** Chrome DevTools, PageSpeed, cPanel
+- **AI-assisted development:** Claude Code
 
 ## Contact
 
-Open to remote work. Message me on [LinkedIn](https://www.linkedin.com/in/muhammad-usman-jamil-dev).
+Available for remote work. Message me on [LinkedIn](https://www.linkedin.com/in/muhammad-usman-jamil-dev).

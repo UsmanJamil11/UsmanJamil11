@@ -4,21 +4,35 @@
 
 I build, test and maintain WordPress websites for businesses. My recent work is on multilingual marketplaces in English, Arabic and Urdu. I have 4+ years of experience and 20+ delivered websites.
 
+## Current projects
+
+### [Serve The Galaxy](https://servethegalaxy.com)
+
+A Saudi marketplace for skilled work, in English and Arabic (right-to-left). **Built and managed by me.**
+
+- Clients post a request and receive proposals from professionals
+- Service categories with search by city
+- Business registration and verification
+- Subscription plans for professionals, with online payments
+
+### [Tajer](https://thetajer.com)
+
+A fashion and textile network for Pakistan, in English and Urdu (right-to-left). **Lead developer.**
+
+- Bazaar for fashion, fabrics and wholesale supplies
+- E-tailoring: find a tailor, upload a design and request quotes
+- Talent portfolios, project briefs and a jobs board
+- Newsfeed and business dashboards
+
+The code for both projects is private. You can see the live websites through the links above.
+
 ## What I can help with
 
 - **New websites:** business sites, WooCommerce stores and marketplaces
 - **Figma to WordPress:** responsive pages that match the design
+- **Multilingual sites:** English, Arabic and Urdu, including right-to-left layouts
 - **Fixes and care:** bugs, migrations, updates and page speed
 - **Website QA:** functional and responsive testing with clear bug reports
-
-## Current projects
-
-| Project | About | My role |
-|---|---|---|
-| [Serve The Galaxy](https://servethegalaxy.com) | Saudi services marketplace in English and Arabic, with project requests, proposals and paid plans | Built and managed by me |
-| [Tajer](https://thetajer.com) | Fashion and textile platform in English and Urdu, with product listings, a tailor directory and jobs | Lead developer |
-
-Client and product code is kept in private repositories. You can see the live websites above.
 
 ## Tools
 
